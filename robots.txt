@@ -1,0 +1,7 @@
+
+User-agent: *
+Disallow: /admin/
+Disallow: /private/
+Disallow: /internal/
+
+Sitemap: https://YOUR-DOMAIN.com/sitemap.xml
